@@ -1,0 +1,176 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fusionGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8102E;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FCD116;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006B3F;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="heartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8102E;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="globeGrad">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#4A90E2;stop-opacity:0.6" />
+    </radialGradient>
+    
+    <pattern id="worldMap" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 0 20 Q 10 15 20 20 Q 30 25 40 20" stroke="#006B3F" stroke-width="2" fill="none" opacity="0.4"/>
+      <circle cx="10" cy="20" r="3" fill="#C8102E" opacity="0.5"/>
+      <circle cx="30" cy="20" r="3" fill="#FCD116" opacity="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- Outer Circle -->
+  <circle cx="400" cy="400" r="380" fill="none" stroke="url(#fusionGrad1)" stroke-width="4"/>
+  <circle cx="400" cy="400" r="365" fill="none" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Unity symbols at cardinal points -->
+  <g id="unity-symbols">
+    <!-- Top - Linked hands -->
+    <path d="M 380 90 Q 380 80 390 80 L 410 80 Q 420 80 420 90 L 420 100 Q 420 110 410 110 L 390 110 Q 380 110 380 100 Z" fill="#FCD116" stroke="#000" stroke-width="1.5"/>
+    <path d="M 385 95 L 395 95 M 405 95 L 415 95" stroke="#C8102E" stroke-width="2"/>
+    
+    <!-- Bottom - Unity knot -->
+    <path d="M 390 710 Q 380 700 390 690 Q 400 680 410 690 Q 420 700 410 710 Q 400 720 390 710 Z" fill="#006B3F" stroke="#000" stroke-width="1.5"/>
+    
+    <!-- Left & Right - Connection symbols -->
+    <circle cx="90" cy="400" r="12" fill="#C8102E" stroke="#FCD116" stroke-width="2"/>
+    <circle cx="710" cy="400" r="12" fill="#006B3F" stroke="#FCD116" stroke-width="2"/>
+  </g>
+  
+  <!-- Central Fusion Symbol: Tama Drum forming a Heart-Globe -->
+  <g id="fusion-drum-heart-globe">
+    <!-- Globe background with world pattern -->
+    <circle cx="400" cy="400" r="160" fill="url(#globeGrad)"/>
+    <circle cx="400" cy="400" r="160" fill="url(#worldMap)"/>
+    
+    <!-- Latitude/Longitude lines -->
+    <circle cx="400" cy="400" r="160" fill="none" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+    <ellipse cx="400" cy="400" rx="160" ry="80" fill="none" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+    <ellipse cx="400" cy="400" rx="160" ry="40" fill="none" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+    <line x1="240" y1="400" x2="560" y2="400" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+    <line x1="400" y1="240" x2="400" y2="560" stroke="#4A90E2" stroke-width="1" opacity="0.3"/>
+    
+    <!-- Heart shape overlay -->
+    <path d="M 400 320 
+             C 400 300 380 280 355 280 
+             C 330 280 315 295 315 320 
+             C 315 340 330 360 400 420
+             C 470 360 485 340 485 320
+             C 485 295 470 280 445 280
+             C 420 280 400 300 400 320 Z" 
+          fill="url(#heartGrad)" opacity="0.7" stroke="#C8102E" stroke-width="3"/>
+    
+    <!-- Tama drum integrated into the heart-globe -->
+    <g id="drum-fusion">
+      <!-- Drum body (stylized to fit within heart) -->
+      <ellipse cx="400" cy="380" rx="70" ry="20" fill="#8B4513" opacity="0.8"/>
+      <rect x="330" y="380" width="140" height="90" fill="#D2691E" opacity="0.8" rx="3"/>
+      <ellipse cx="400" cy="470" rx="70" ry="20" fill="#8B4513" opacity="0.9"/>
+      
+      <!-- Decorative drum patterns -->
+      <ellipse cx="400" cy="380" rx="65" ry="18" fill="none" stroke="#FCD116" stroke-width="2"/>
+      <ellipse cx="400" cy="470" rx="65" ry="18" fill="none" stroke="#FCD116" stroke-width="2"/>
+      
+      <!-- Rope lacing forming connection lines -->
+      <path d="M 330 390 Q 310 425 330 460" stroke="#FCD116" stroke-width="3" fill="none"/>
+      <path d="M 470 390 Q 490 425 470 460" stroke="#FCD116" stroke-width="3" fill="none"/>
+      
+      <!-- Cultural beads on ropes -->
+      <circle cx="310" cy="410" r="6" fill="#C8102E"/>
+      <circle cx="310" cy="440" r="6" fill="#006B3F"/>
+      <circle cx="490" cy="410" r="6" fill="#006B3F"/>
+      <circle cx="490" cy="440" r="6" fill="#C8102E"/>
+      
+      <!-- Drum stick pointing to unity -->
+      <line x1="480" y1="420" x2="530" y2="390" stroke="#8B4513" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="535" cy="385" rx="10" ry="12" fill="#C8102E" stroke="#000" stroke-width="1"/>
+    </g>
+    
+    <!-- Continental symbols (Africa highlighted) -->
+    <g id="africa-symbol" opacity="0.6">
+      <path d="M 380 350 Q 375 340 380 330 L 385 325 L 390 330 L 395 325 L 400 330 L 405 335 L 410 340 L 410 350 L 405 360 L 395 365 L 385 360 Z" 
+            fill="#006B3F" stroke="#FCD116" stroke-width="1.5"/>
+    </g>
+    
+    <!-- Connecting lines showing global unity -->
+    <g id="connection-lines" opacity="0.4">
+      <line x1="300" y1="350" x2="500" y2="350" stroke="#FCD116" stroke-width="2"/>
+      <line x1="300" y1="450" x2="500" y2="450" stroke="#FCD116" stroke-width="2"/>
+      <circle cx="300" cy="350" r="4" fill="#C8102E"/>
+      <circle cx="500" cy="350" r="4" fill="#006B3F"/>
+      <circle cx="300" cy="450" r="4" fill="#006B3F"/>
+      <circle cx="500" cy="450" r="4" fill="#C8102E"/>
+    </g>
+  </g>
+  
+  <!-- Decorative cultural fusion elements -->
+  <g id="cultural-fusion-elements">
+    <!-- Senegalese-inspired patterns (left side) -->
+    <g transform="translate(150, 400)">
+      <circle r="25" fill="none" stroke="#C8102E" stroke-width="2"/>
+      <path d="M -15 0 L 15 0 M 0 -15 L 0 15" stroke="#FCD116" stroke-width="2"/>
+      <circle r="8" fill="#006B3F"/>
+    </g>
+    
+    <!-- Ghanaian-inspired patterns (right side) -->
+    <g transform="translate(650, 400)">
+      <rect x="-20" y="-20" width="40" height="40" fill="none" stroke="#006B3F" stroke-width="2" transform="rotate(45)"/>
+      <circle r="8" fill="#FCD116"/>
+      <path d="M -12 0 L 12 0 M 0 -12 L 0 12" stroke="#C8102E" stroke-width="2"/>
+    </g>
+    
+    <!-- Unity circles connecting cultures -->
+    <circle cx="250" cy="300" r="15" fill="#FCD116" opacity="0.5"/>
+    <circle cx="550" cy="300" r="15" fill="#C8102E" opacity="0.5"/>
+    <circle cx="250" cy="500" r="15" fill="#006B3F" opacity="0.5"/>
+    <circle cx="550" cy="500" r="15" fill="#FCD116" opacity="0.5"/>
+    
+    <!-- Connecting arcs -->
+    <path d="M 250 300 Q 400 250 550 300" stroke="#C8102E" stroke-width="1.5" fill="none" opacity="0.4"/>
+    <path d="M 250 500 Q 400 550 550 500" stroke="#006B3F" stroke-width="1.5" fill="none" opacity="0.4"/>
+  </g>
+  
+  <!-- Kente-inspired decorative band -->
+  <g id="kente-accent">
+    <rect x="200" y="570" width="400" height="5" fill="#FCD116"/>
+    <rect x="200" y="577" width="400" height="5" fill="#C8102E"/>
+    <rect x="200" y="584" width="400" height="5" fill="#006B3F"/>
+    
+    <!-- Decorative diamonds -->
+    <rect x="280" y="572" width="10" height="10" fill="#006B3F" transform="rotate(45 285 577)"/>
+    <rect x="395" y="572" width="10" height="10" fill="#C8102E" transform="rotate(45 400 577)"/>
+    <rect x="510" y="572" width="10" height="10" fill="#FCD116" transform="rotate(45 515 577)"/>
+  </g>
+  
+  <!-- Team Name (Top Arc) -->
+  <path id="topArc3" d="M 140 400 A 260 260 0 0 1 660 400" fill="none"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#2C3E50" letter-spacing="7">
+    <textPath href="#topArc3" startOffset="50%" text-anchor="middle">
+      TERANGA TAMA
+    </textPath>
+  </text>
+  
+  <!-- Decorative accent above name -->
+  <path d="M 350 180 L 400 160 L 450 180" stroke="url(#fusionGrad1)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="400" cy="160" r="6" fill="#FCD116"/>
+  
+  <!-- Slogan (Bottom Arc) -->
+  <path id="bottomArc3" d="M 660 400 A 260 260 0 0 1 140 400" fill="none"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500" fill="#555" letter-spacing="2.5">
+    <textPath href="#bottomArc3" startOffset="50%" text-anchor="middle">
+      Communication • Community Service • Unity
+    </textPath>
+  </text>
+  
+  <!-- Decorative accent below slogan -->
+  <path d="M 350 640 L 400 660 L 450 640" stroke="url(#fusionGrad1)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="400" cy="660" r="6" fill="#006B3F"/>
+  
+  <!-- Subtle outer glow effect -->
+  <circle cx="400" cy="400" r="370" fill="none" stroke="#E8E8E8" stroke-width="0.5" opacity="0.5"/>
+  <circle cx="400" cy="400" r="355" fill="none" stroke="#F0F0F0" stroke-width="0.5" opacity="0.5"/>
+</svg>

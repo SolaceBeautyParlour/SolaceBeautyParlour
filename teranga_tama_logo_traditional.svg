@@ -1,0 +1,149 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="kentePattern1" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#FCD116"/>
+      <rect x="10" width="10" height="10" fill="#C8102E"/>
+      <rect y="10" width="10" height="10" fill="#006B3F"/>
+      <rect x="10" y="10" width="10" height="10" fill="#000000"/>
+    </pattern>
+    
+    <pattern id="kentePattern2" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="30" y2="30" stroke="#FCD116" stroke-width="3"/>
+      <line x1="30" y1="0" x2="0" y2="30" stroke="#C8102E" stroke-width="3"/>
+      <circle cx="15" cy="15" r="5" fill="#006B3F"/>
+    </pattern>
+    
+    <radialGradient id="drumGrad">
+      <stop offset="0%" style="stop-color:#D2691E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background decorative circle -->
+  <circle cx="400" cy="400" r="390" fill="#FFF8DC"/>
+  
+  <!-- Outer decorative border with Kente pattern -->
+  <circle cx="400" cy="400" r="380" fill="none" stroke="url(#kentePattern1)" stroke-width="25"/>
+  
+  <!-- Shield-like badge background -->
+  <circle cx="400" cy="400" r="350" fill="#FFFAF0" stroke="#8B4513" stroke-width="4"/>
+  
+  <!-- Adinkra-inspired corner symbols (Sankofa birds and Gye Nyame) -->
+  <g id="adinkra-top">
+    <!-- Top Sankofa bird -->
+    <circle cx="400" cy="100" r="25" fill="#C8102E" stroke="#000" stroke-width="2"/>
+    <path d="M 400 75 Q 380 60 370 80 Q 365 90 375 95 L 400 100" fill="#FCD116" stroke="#000" stroke-width="2"/>
+    <path d="M 400 75 Q 420 60 430 80 Q 435 90 425 95 L 400 100" fill="#FCD116" stroke="#000" stroke-width="2"/>
+    <circle cx="395" cy="95" r="3" fill="#000"/>
+    <circle cx="405" cy="95" r="3" fill="#000"/>
+  </g>
+  
+  <!-- Decorative Adinkra patterns around the circle -->
+  <g id="adinkra-patterns">
+    <!-- Left side -->
+    <path d="M 80 380 L 100 380 L 100 420 L 80 420 Z M 90 370 L 90 430" stroke="#006B3F" stroke-width="3" fill="none"/>
+    <circle cx="90" cy="370" r="5" fill="#FCD116"/>
+    <circle cx="90" cy="430" r="5" fill="#FCD116"/>
+    
+    <!-- Right side -->
+    <path d="M 720 380 L 700 380 L 700 420 L 720 420 Z M 710 370 L 710 430" stroke="#006B3F" stroke-width="3" fill="none"/>
+    <circle cx="710" cy="370" r="5" fill="#FCD116"/>
+    <circle cx="710" cy="430" r="5" fill="#FCD116"/>
+    
+    <!-- Bottom Gye Nyame symbol -->
+    <g transform="translate(400, 680)">
+      <path d="M 0 -20 Q -15 -10 -15 5 Q -15 15 0 20 Q 15 15 15 5 Q 15 -10 0 -20 Z" fill="#C8102E" stroke="#000" stroke-width="2"/>
+      <path d="M -8 0 L 8 0 M 0 -10 L 0 10" stroke="#FCD116" stroke-width="3"/>
+    </g>
+  </g>
+  
+  <!-- Vibrant Kente-inspired decorative bands -->
+  <g id="kente-bands">
+    <rect x="150" y="560" width="500" height="8" fill="#FCD116"/>
+    <rect x="150" y="570" width="500" height="8" fill="#C8102E"/>
+    <rect x="150" y="580" width="500" height="8" fill="#006B3F"/>
+    <rect x="150" y="590" width="500" height="8" fill="#000000"/>
+    
+    <!-- Decorative squares -->
+    <rect x="160" y="565" width="15" height="15" fill="#006B3F" transform="rotate(45 167.5 572.5)"/>
+    <rect x="300" y="565" width="15" height="15" fill="#C8102E" transform="rotate(45 307.5 572.5)"/>
+    <rect x="440" y="565" width="15" height="15" fill="#FCD116" transform="rotate(45 447.5 572.5)"/>
+    <rect x="580" y="565" width="15" height="15" fill="#006B3F" transform="rotate(45 587.5 572.5)"/>
+  </g>
+  
+  <!-- Central Tama Drum (Traditional, Detailed) -->
+  <g id="tama-drum-traditional">
+    <!-- Drum shadow -->
+    <ellipse cx="405" cy="505" rx="90" ry="28" fill="#000" opacity="0.2"/>
+    
+    <!-- Drum body with texture -->
+    <ellipse cx="400" cy="370" rx="90" ry="28" fill="url(#drumGrad)"/>
+    <rect x="310" y="370" width="180" height="130" fill="url(#drumGrad)"/>
+    <ellipse cx="400" cy="500" rx="90" ry="28" fill="#8B4513"/>
+    
+    <!-- Drum decorative patterns -->
+    <ellipse cx="400" cy="370" rx="85" ry="25" fill="none" stroke="#FCD116" stroke-width="2"/>
+    <ellipse cx="400" cy="500" rx="85" ry="25" fill="none" stroke="#FCD116" stroke-width="2"/>
+    
+    <!-- Traditional rope lacing with beads -->
+    <g id="lacing">
+      <path d="M 310 380 Q 280 400 280 435 Q 280 470 310 490" stroke="#FCD116" stroke-width="4" fill="none"/>
+      <path d="M 490 380 Q 520 400 520 435 Q 520 470 490 490" stroke="#FCD116" stroke-width="4" fill="none"/>
+      
+      <!-- Decorative beads -->
+      <circle cx="280" cy="395" r="8" fill="#C8102E" stroke="#000" stroke-width="1"/>
+      <circle cx="280" cy="420" r="8" fill="#006B3F" stroke="#000" stroke-width="1"/>
+      <circle cx="280" cy="445" r="8" fill="#FCD116" stroke="#000" stroke-width="1"/>
+      <circle cx="280" cy="470" r="8" fill="#C8102E" stroke="#000" stroke-width="1"/>
+      
+      <circle cx="520" cy="395" r="8" fill="#C8102E" stroke="#000" stroke-width="1"/>
+      <circle cx="520" cy="420" r="8" fill="#006B3F" stroke="#000" stroke-width="1"/>
+      <circle cx="520" cy="445" r="8" fill="#FCD116" stroke="#000" stroke-width="1"/>
+      <circle cx="520" cy="470" r="8" fill="#C8102E" stroke="#000" stroke-width="1"/>
+      
+      <!-- Zigzag lacing -->
+      <path d="M 310 385 L 280 395 M 310 410 L 280 420 M 310 435 L 280 445 M 310 460 L 280 470 M 310 485 L 280 490" stroke="#FCD116" stroke-width="3"/>
+      <path d="M 490 385 L 520 395 M 490 410 L 520 420 M 490 435 L 520 445 M 490 460 L 520 470 M 490 485 L 520 490" stroke="#FCD116" stroke-width="3"/>
+    </g>
+    
+    <!-- Drum stick with traditional design -->
+    <line x1="530" y1="410" x2="600" y2="360" stroke="#8B4513" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="605" cy="355" rx="15" ry="18" fill="#C8102E" stroke="#000" stroke-width="2"/>
+    <path d="M 595 355 L 615 355" stroke="#FCD116" stroke-width="2"/>
+  </g>
+  
+  <!-- Decorative cultural patterns around drum -->
+  <g id="cultural-accents">
+    <circle cx="250" cy="300" r="15" fill="#FCD116" opacity="0.7"/>
+    <circle cx="550" cy="300" r="15" fill="#C8102E" opacity="0.7"/>
+    <circle cx="250" cy="520" r="15" fill="#006B3F" opacity="0.7"/>
+    <circle cx="550" cy="520" r="15" fill="#FCD116" opacity="0.7"/>
+    
+    <!-- Small Adinkra symbols -->
+    <path d="M 250 300 L 260 310 L 240 310 Z" fill="#C8102E"/>
+    <path d="M 550 300 L 560 310 L 540 310 Z" fill="#006B3F"/>
+  </g>
+  
+  <!-- Team Name (Top Arc) - Hand-crafted style -->
+  <path id="topArc2" d="M 130 400 A 270 270 0 0 1 670 400" fill="none"/>
+  <text font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#8B4513" letter-spacing="6" style="paint-order: stroke; stroke: #FCD116; stroke-width: 2px;">
+    <textPath href="#topArc2" startOffset="50%" text-anchor="middle">
+      TERANGA TAMA
+    </textPath>
+  </text>
+  
+  <!-- Decorative stars above name -->
+  <path d="M 200 250 L 205 265 L 220 265 L 208 274 L 213 289 L 200 280 L 187 289 L 192 274 L 180 265 L 195 265 Z" fill="#C8102E"/>
+  <path d="M 600 250 L 605 265 L 620 265 L 608 274 L 613 289 L 600 280 L 587 289 L 592 274 L 580 265 L 595 265 Z" fill="#C8102E"/>
+  
+  <!-- Slogan (Bottom Arc) - Artistic style -->
+  <path id="bottomArc2" d="M 670 400 A 270 270 0 0 1 130 400" fill="none"/>
+  <text font-family="Georgia, serif" font-size="24" font-weight="600" fill="#2C3E50" letter-spacing="2">
+    <textPath href="#bottomArc2" startOffset="50%" text-anchor="middle">
+      Communication • Community Service • Unity
+    </textPath>
+  </text>
+  
+  <!-- Outer decorative elements -->
+  <circle cx="400" cy="400" r="360" fill="none" stroke="#C8102E" stroke-width="2" stroke-dasharray="10,5"/>
+</svg>

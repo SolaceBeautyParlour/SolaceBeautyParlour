@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teranga Tama - Logo Designs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #2C3E50;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .tagline {
+            font-size: 1.3em;
+            color: #7f8c8d;
+            font-weight: 300;
+            margin-bottom: 10px;
+        }
+        
+        .slogan {
+            font-size: 1.1em;
+            color: #C8102E;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        
+        .logos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .logo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+        
+        .logo-card h2 {
+            font-size: 1.8em;
+            color: #2C3E50;
+            margin-bottom: 15px;
+            text-align: center;
+            border-bottom: 3px solid #C8102E;
+            padding-bottom: 10px;
+        }
+        
+        .logo-card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 1.05em;
+        }
+        
+        .logo-display {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+            margin-bottom: 20px;
+        }
+        
+        .logo-display img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .download-section {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .download-btn {
+            background: linear-gradient(135deg, #C8102E 0%, #8B0000 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(200, 16, 46, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(200, 16, 46, 0.4);
+        }
+        
+        .download-btn.secondary {
+            background: linear-gradient(135deg, #006B3F 0%, #004d2e 100%);
+            box-shadow: 0 4px 15px rgba(0, 107, 63, 0.3);
+        }
+        
+        .download-btn.secondary:hover {
+            box-shadow: 0 6px 20px rgba(0, 107, 63, 0.4);
+        }
+        
+        .usage-guide {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+        
+        .usage-guide h2 {
+            font-size: 2em;
+            color: #2C3E50;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .usage-item {
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #C8102E;
+        }
+        
+        .usage-item h3 {
+            color: #2C3E50;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .usage-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .usage-item li {
+            color: #555;
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .usage-item li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #006B3F;
+            font-weight: bold;
+        }
+        
+        .color-palette {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        
+        .color-swatch {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 100px;
+            height: 100px;
+            border-radius: 15px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .color-name {
+            font-weight: 600;
+            color: #2C3E50;
+            font-size: 0.9em;
+        }
+        
+        .color-code {
+            font-size: 0.85em;
+            color: #7f8c8d;
+            font-family: monospace;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        footer p {
+            color: #7f8c8d;
+            font-size: 1.1em;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+            
+            .logos-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .usage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TERANGA TAMA</h1>
+            <p class="tagline">Logo Design Collection</p>
+            <p class="slogan">Communication • Community Service • Unity</p>
+            <p style="margin-top: 20px; color: #555; font-size: 1.05em;">
+                A fusion of Senegalese and Ghanaian cultural heritage, celebrating unity through the Tama drum
+            </p>
+        </header>
+        
+        <div class="logos-grid">
+            <!-- Modern Pan-African Logo -->
+            <div class="logo-card">
+                <h2>Modern Pan-African</h2>
+                <p>Sleek, minimalist design with clean lines and elegant symbolism. Perfect for professional letterheads and corporate communications.</p>
+                <div class="logo-display">
+                    <img src="teranga_tama_logo_modern.svg" alt="Modern Pan-African Logo">
+                </div>
+                <div class="download-section">
+                    <a href="teranga_tama_logo_modern.svg" download class="download-btn">Download SVG</a>
+                </div>
+            </div>
+            
+            <!-- Traditional Artistic Logo -->
+            <div class="logo-card">
+                <h2>Traditional Artistic</h2>
+                <p>Vibrant, hand-crafted look with rich cultural patterns. Features Adinkra symbols and Kente-inspired designs for authentic cultural representation.</p>
+                <div class="logo-display">
+                    <img src="teranga_tama_logo_traditional.svg" alt="Traditional Artistic Logo">
+                </div>
+                <div class="download-section">
+                    <a href="teranga_tama_logo_traditional.svg" download class="download-btn">Download SVG</a>
+                </div>
+            </div>
+            
+            <!-- Fusion Symbol Logo -->
+            <div class="logo-card">
+                <h2>Fusion Symbol</h2>
+                <p>Tama drum forming a heart-globe, symbolizing global unity and cultural connection. Blends Senegalese and Ghanaian elements in harmony.</p>
+                <div class="logo-display">
+                    <img src="teranga_tama_logo_fusion.svg" alt="Fusion Symbol Logo">
+                </div>
+                <div class="download-section">
+                    <a href="teranga_tama_logo_fusion.svg" download class="download-btn">Download SVG</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="usage-guide">
+            <h2>Logo Usage Guide</h2>
+            
+            <div class="usage-grid">
+                <div class="usage-item">
+                    <h3>🎨 Modern Pan-African</h3>
+                    <ul>
+                        <li>Business cards</li>
+                        <li>Professional letterheads</li>
+                        <li>Corporate presentations</li>
+                        <li>Digital signatures</li>
+                        <li>Website headers</li>
+                    </ul>
+                </div>
+                
+                <div class="usage-item">
+                    <h3>🖌️ Traditional Artistic</h3>
+                    <ul>
+                        <li>Cultural event posters</li>
+                        <li>Festival banners</li>
+                        <li>Community newsletters</li>
+                        <li>Social media graphics</li>
+                        <li>Merchandise designs</li>
+                    </ul>
+                </div>
+                
+                <div class="usage-item">
+                    <h3>🌍 Fusion Symbol</h3>
+                    <ul>
+                        <li>International communications</li>
+                        <li>Unity campaign materials</li>
+                        <li>Partnership documents</li>
+                        <li>Global outreach programs</li>
+                        <li>Collaborative projects</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h2 style="margin-top: 50px;">Color Palette</h2>
+            <div class="color-palette">
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #C8102E;"></div>
+                    <div class="color-name">Senegalese Red</div>
+                    <div class="color-code">#C8102E</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #FCD116;"></div>
+                    <div class="color-name">Golden Yellow</div>
+                    <div class="color-code">#FCD116</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #006B3F;"></div>
+                    <div class="color-name">Ghanaian Green</div>
+                    <div class="color-code">#006B3F</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #8B4513;"></div>
+                    <div class="color-name">Drum Brown</div>
+                    <div class="color-code">#8B4513</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #2C3E50;"></div>
+                    <div class="color-name">Deep Blue</div>
+                    <div class="color-code">#2C3E50</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p><strong>File Format:</strong> All logos are provided in SVG (Scalable Vector Graphics) format</p>
+            <p style="margin-top: 10px;">SVG files can be scaled to any size without loss of quality - perfect for both print and digital use</p>
+            <p style="margin-top: 20px; color: #C8102E; font-weight: 600;">
+                Teranga Tama - Uniting Communities Through Communication and Service
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
